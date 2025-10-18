@@ -19,7 +19,7 @@
   <a href="https://twitter.com/nestframework" target="_blank"><img src="https://img.shields.io/twitter/follow/nestframework.svg?style=social&label=Follow" alt="Follow us on Twitter"></a>
 </p>
 
-<div align='center'>># Equipment Analysis Backend</div>
+<div align='center'><font size='70'>Equipment Analysis Backend<font/></div>
 
 ## 🌐 项目概览
 
