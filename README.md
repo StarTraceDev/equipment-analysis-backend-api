@@ -36,6 +36,7 @@
 
 ## 🗂️ 项目结构解析
 
+```
 src/
 ├── app.module.ts           # 应用根模块 - 模块注册入口 
 ├── main.ts                 # 应用启动引导 - 服务初始化
@@ -58,6 +59,7 @@ src/
         │   ├── equipment-analysis.service.ts     # 数据聚合服务 
         │   └── random-data.service.ts            # 随机数生成器 
         └── equipment-analysis.module.ts   # 功能模块注册
+```
 
 ## 🔧 功能说明与接口列表
 
