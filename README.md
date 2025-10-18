@@ -21,17 +21,57 @@
   <!--[![Backers on Open Collective](https://opencollective.com/nest/backers/badge.svg)](https://opencollective.com/nest#backer)
   [![Sponsors on Open Collective](https://opencollective.com/nest/sponsors/badge.svg)](https://opencollective.com/nest#sponsor)-->
 
-## Description
+# Equipment Analysis Backend 项目文档
 
-[Nest](https://github.com/nestjs/nest) framework TypeScript starter repository.
+## 🌐 项目概览
 
-## Project setup
+| 属性 | 说明 |
+|------|------|
+| 项目名称 | Equipment Analysis Backend |
+| 技术栈 | NestJS + TypeScript |
+| 主要功能 | 设备分组详情、在线状态监控、汇总卡片数据、设备状态分布、运行统计 |
+| 数据模式 | 随机模拟数据（便于开发和演示） |
+| 默认端口 | 3000 |
+| HTTP 方法 | 全部为 GET 请求 |
 
-```bash
-$ pnpm install
-```
+## 🗂️ 项目结构解析
 
-## Compile and run the project
+src/
+├── app.module.ts           # 应用根模块 - 模块注册入口 
+├── main.ts                 # 应用启动引导 - 服务初始化
+└── modules/
+     └── equipment-analysis/
+        ├── constants/     # 静态配置数据 
+        │   ├── equipment-groups.const.ts   # 设备分组/状态枚举 
+        │   └── summary-config.const.ts     # 概览卡片配置 
+        ├── controllers/   # API控制器 
+        │   └── equipment-analysis.controller.ts   # REST端点定义 
+        ├── dto/           # 数据传输对象 
+        │   └── pagination.dto.ts           # 分页参数校验 
+        ├── interfaces/    # 类型接口 
+        │   ├── equipment-detail.interface.ts     # 设备详情结构 
+        │   ├── online-status.interface.ts        # 在线状态结构 
+        │   ├── operation-stats.interface.ts      # 运行统计结构
+        │   ├── status-chart.interface.ts         # 状态图表结构
+        │   └── summary-card.interface.ts         # 概览卡片结构
+        ├── services/      # 业务逻辑层 
+        │   ├── equipment-analysis.service.ts     # 数据聚合服务 
+        │   └── random-data.service.ts            # 随机数生成器 
+        └── equipment-analysis.module.ts   # 功能模块注册
+
+## 🔧 功能说明与接口列表
+
+### 支持的 API 路径（Base URL: `http://localhost:3000/equipment/analysis`）
+
+| 接口路径 | 方法 | 描述 | 参数 |
+|----------|------|------|------|
+| `/equipmentDetail` | GET | 获取设备分组详细信息（支持分页） | `page`, `pageSize`（可选，默认 1 和 50） |
+| `/online` | GET | 获取在线状态指标数据 | 无 |
+| `/equipment` | GET | 获取首页"汇总卡片"统计数据 | 无 |
+| `/equipmentStatus` | GET | 获取各类设备状态的数量分布（如运行中、待报废等） | 无 |
+| `/operation` | GET | 获取整体运行统计：在线/离线设备数 | 无 |
+
+## 快速启动
 
 ```bash
 # development
@@ -43,56 +83,3 @@ $ pnpm run start:dev
 # production mode
 $ pnpm run start:prod
 ```
-
-## Run tests
-
-```bash
-# unit tests
-$ pnpm run test
-
-# e2e tests
-$ pnpm run test:e2e
-
-# test coverage
-$ pnpm run test:cov
-```
-
-## Deployment
-
-When you're ready to deploy your NestJS application to production, there are some key steps you can take to ensure it runs as efficiently as possible. Check out the [deployment documentation](https://docs.nestjs.com/deployment) for more information.
-
-If you are looking for a cloud-based platform to deploy your NestJS application, check out [Mau](https://mau.nestjs.com), our official platform for deploying NestJS applications on AWS. Mau makes deployment straightforward and fast, requiring just a few simple steps:
-
-```bash
-$ pnpm install -g @nestjs/mau
-$ mau deploy
-```
-
-With Mau, you can deploy your application in just a few clicks, allowing you to focus on building features rather than managing infrastructure.
-
-## Resources
-
-Check out a few resources that may come in handy when working with NestJS:
-
-- Visit the [NestJS Documentation](https://docs.nestjs.com) to learn more about the framework.
-- For questions and support, please visit our [Discord channel](https://discord.gg/G7Qnnhy).
-- To dive deeper and get more hands-on experience, check out our official video [courses](https://courses.nestjs.com/).
-- Deploy your application to AWS with the help of [NestJS Mau](https://mau.nestjs.com) in just a few clicks.
-- Visualize your application graph and interact with the NestJS application in real-time using [NestJS Devtools](https://devtools.nestjs.com).
-- Need help with your project (part-time to full-time)? Check out our official [enterprise support](https://enterprise.nestjs.com).
-- To stay in the loop and get updates, follow us on [X](https://x.com/nestframework) and [LinkedIn](https://linkedin.com/company/nestjs).
-- Looking for a job, or have a job to offer? Check out our official [Jobs board](https://jobs.nestjs.com).
-
-## Support
-
-Nest is an MIT-licensed open source project. It can grow thanks to the sponsors and support by the amazing backers. If you'd like to join them, please [read more here](https://docs.nestjs.com/support).
-
-## Stay in touch
-
-- Author - [Kamil Myśliwiec](https://twitter.com/kammysliwiec)
-- Website - [https://nestjs.com](https://nestjs.com/)
-- Twitter - [@nestframework](https://twitter.com/nestframework)
-
-## License
-
-Nest is [MIT licensed](https://github.com/nestjs/nest/blob/master/LICENSE).
