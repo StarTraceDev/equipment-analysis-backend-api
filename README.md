@@ -54,14 +54,17 @@ src/
 ## 快速启动
 
 ```bash
-# development
-$ pnpm run start
+# 安装依赖
+pnpm install
 
-# watch mode
-$ pnpm run start:dev
+# 启动开发服务器
+pnpm run start
 
-# production mode
-$ pnpm run start:prod
+# 启动监视模式（开发模式，文件变化时自动重启）
+pnpm run start:dev
+
+# 启动生产模式
+pnpm run start:prod
 ```
 
 
