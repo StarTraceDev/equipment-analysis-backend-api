@@ -1,8 +1,3 @@
-<div align="center" style="font-size: 30px;">
-
-**Equipment Analysis Backend Api**
-</div>
-
 ## 前端项目
 <a href="http://nestjs.com/" target="blank"> Equipment Analysis Backend Web</a>
 
