@@ -1,7 +1,6 @@
 <div align="center">
 
-# Equipment Analysis Backend Api
-
+**Equipment Analysis Backend Api**
 </div>
 
 ## 前端项目
