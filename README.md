@@ -70,26 +70,32 @@ $ pnpm run start:prod
 
 This template should help get you started developing with Vue 3 in Vite.
 
-## Recommended IDE Setup
+## 🗂️ 项目结构解析
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
-
-## Recommended Browser Setup
-
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd) 
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
-
-## Type Support for `.vue` Imports in TS
-
-TypeScript cannot handle type information for `.vue` imports by default, so we replace the `tsc` CLI with `vue-tsc` for type checking. In editors, we need [Volar](https://marketplace.visualstudio.com/items?itemName=Vue.volar) to make the TypeScript language service aware of `.vue` types.
-
-## Customize configuration
-
-See [Vite Configuration Reference](https://vite.dev/config/).
+```
+src/
+├── api/
+│    └── index.ts      # 大屏数据 API
+├── assets/         # 素材
+│    ├── image
+│    ├── svg
+├── components/
+│    ├── AnimatedNumber.vue     # 动画数字组件
+│    ├── RingGauge.vue          # 环形仪表盘
+│    └── WaveProgress.vue       # 波浪进度条
+├── types/
+│     └── index.ts     # 通用类型定义
+├── utils/
+│     ├── request.ts         # 封装Axios请求
+│     └── useChartData.ts    # 图表数据处理工具
+├── views/
+│     ├── EquipmentCellList.vue   # 设备组列表
+│     ├── EquipmentRatio.vue      # 设备在线、类型、预警
+│     ├── EquipmentStatus.vue     # 设备状态、运行率
+│     └── EquipmentTop.vue        # 顶部数据
+├── App.vue      # 主入口
+└── main.ts      # 主入口
+```
 
 ## Project Setup
 
