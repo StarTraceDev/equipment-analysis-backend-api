@@ -1,6 +1,5 @@
 <div align='center' style="font-size:100px;font-weight:bold;">** Equipment Analysis Backend **</div>
-<span style="font-size:128px; font-weight:bold">这是18像素的加粗文字</span>
-
+<center>**Equipment Analysis Backend**</center>
 ## 前端项目
 <a href="http://nestjs.com/" target="blank"> Equipment Analysis Backend </a>
 
