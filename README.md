@@ -1,8 +1,8 @@
-<p align="center">
+<!-- <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo-small.svg" width="120" alt="Nest Logo" /></a>
-</p>
+</p> -->
 
-<div align='center'><font size='70'>Equipment Analysis Backend<font/></div>
+<div align='center'><font size='170'>Equipment Analysis Backend<font/></div>
 
 ## 前端项目
 <a href="http://nestjs.com/" target="blank"> Equipment Analysis Backend </a>
