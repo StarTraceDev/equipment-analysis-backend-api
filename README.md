@@ -1,4 +1,4 @@
-<div align='center' style="font-size:1.5em;font-weight:bold;">Equipment Analysis Backend</div>
+<div align='center' style="font-size:100.5em;font-weight:bold;">Equipment Analysis Backend</div>
 
 ## 前端项目
 <a href="http://nestjs.com/" target="blank"> Equipment Analysis Backend </a>
