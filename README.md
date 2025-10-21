@@ -1,8 +1,6 @@
-<div align='center'>
-
+<p align="center">
 # Equipment Analysis Backend Api
-
-</div>
+</p>
 
 ## 前端项目
 <a href="http://nestjs.com/" target="blank"> Equipment Analysis Backend Web</a>
