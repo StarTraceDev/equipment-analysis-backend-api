@@ -60,18 +60,29 @@ pnpm install
 # 启动开发服务器
 pnpm run start
 
-# 启动监视模式（开发模式，文件变化时自动重启）
-pnpm run start:dev
+# 构建项目
+pnpm build
 
-# 启动生产模式
-pnpm run start:prod
+# 代码检查
+pnpm lint
 ```
 
 
 
-# Large_Screen_Vue
+## 🌐 项目概览
 
-This template should help get you started developing with Vue 3 in Vite.
+| 属性 | 说明 |
+|------|------|
+| 项目名称 | Equipment Analysis Backend |
+| 技术栈 | Vue3 + TypeScript + Vite |
+| 主要功能 | 大屏可视化工业智能设备管理信息 |
+| 数据模式 | 接口接收随机模拟数据（便于开发和演示） |
+
+## 前端项目
+<a href="http://nestjs.com/" target="blank"> Equipment Analysis Backend Api</a>
+
+## 项目简介
+[项目演示图](https://private-user-images.githubusercontent.com/221164280/503787050-9856e804-d7f4-43e6-ab85-39a2d8e458f5.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjEwNjU0NzMsIm5iZiI6MTc2MTA2NTE3MywicGF0aCI6Ii8yMjExNjQyODAvNTAzNzg3MDUwLTk4NTZlODA0LWQ3ZjQtNDNlNi1hYjg1LTM5YTJkOGU0NThmNS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUxMDIxJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MTAyMVQxNjQ2MTNaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT00ZDkwZGRhYjZmMzhkZjE0ZmZiZmRiNWU0YmI1MjliMDE3MjQ3MDNlNjFkYTU5MGYyNzgwM2ExN2QxMmQ2MjI1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.h0bnUgPG6Gw5pTwK407HPf5dG9J1zvCu1aVSzHnOC7Q)
 
 ## 🗂️ 项目结构解析
 
@@ -115,3 +126,11 @@ pnpm build
 # 代码检查
 pnpm lint
 ```
+
+## 依赖项目
+
+- [GitHub - echarts](https://github.com/apache/echarts)
+
+- [GitHub - screenfull](https://github.com/sindresorhus/screenfull)
+
+- [GitHub - v-scale-screen](https://github.com/Alfred-Skyblue/v-scale-screen)
