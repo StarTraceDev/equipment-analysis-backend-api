@@ -1,4 +1,10 @@
-<img src="https://private-user-images.githubusercontent.com/221164280/504291559-536d1c0a-d19d-412d-8900-2386f81b9051.png?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3NjExNDk5NzcsIm5iZiI6MTc2MTE0OTY3NywicGF0aCI6Ii8yMjExNjQyODAvNTA0MjkxNTU5LTUzNmQxYzBhLWQxOWQtNDEyZC04OTAwLTIzODZmODFiOTA1MS5wbmc_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjUxMDIyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI1MTAyMlQxNjE0MzdaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03OGU2ZjlkYWE3NDJmNWFjMzgxOGM4NzQ3ZTZiOWQxYWVhYTU3M2ExY2NiMDc1ZmJhNGU0NDg0YzkyNDkxMTg1JlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCJ9.oEdlWYKnxe4tCahGGxg7hD50ntqCEZZK0HdRfbhVRNM"/>
+<p align="center">
+  <picture style="width: 320px">
+    <source media="(prefers-color-scheme: light)" srcset="/login/equipment_analysis_backend_api_light.png" />
+    <source media="(prefers-color-scheme: dark)" srcset="/login/equipment_analysis_backend_api_dark.png" />
+    <img src="/login/equipment_analysis_backend_api_dark.png" width="360" alt="EquipmentAnalysisBackendApi logo and name" />
+  </picture>
+</p>
 
 ## 前端项目
 <a href="http://nestjs.com/" target="blank"> Equipment Analysis Backend Web</a>
