@@ -6,6 +6,14 @@
   </picture>
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="/login/equipment_analysis_backend_web_light.png" />
+    <source media="(prefers-color-scheme: dark)" srcset="/login/equipment_analysis_backend_web_dark.png" />
+    <img src="/login/equipment_analysis_backend_web_dark.png" width="600" height="40" alt="EquipmentAnalysisBackendWeb logo and name" />
+  </picture>
+</p>
+
 ## 前端项目
 <a href="http://nestjs.com/" target="blank"> Equipment Analysis Backend Web</a>
 
