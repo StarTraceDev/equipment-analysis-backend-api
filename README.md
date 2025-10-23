@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: light)" srcset="/login/equipment_analysis_backend_api_light.png" />
     <source media="(prefers-color-scheme: dark)" srcset="/login/equipment_analysis_backend_api_dark.png" />
-    <img src="/login/equipment_analysis_backend_api_dark.png" width="800" height="90" alt="EquipmentAnalysisBackendApi logo and name" />
+    <img src="/login/equipment_analysis_backend_api_dark.png" width="600" height="40" alt="EquipmentAnalysisBackendApi logo and name" />
   </picture>
 </p>
 
