@@ -6,10 +6,7 @@
   </picture>
 </p>
 
-## 前端项目
-<a href="https://github.com/StarTraceDev/equipment-analysis-backend-web" target="blank">Equipment Analysis Backend Web</a>
-
-## 🌐 项目概览
+## 项目概览
 
 | 属性 | 说明 |
 |------|------|
@@ -20,7 +17,10 @@
 | 默认端口 | 3000 |
 | HTTP 方法 | 全部为 GET 请求 |
 
-## 🗂️ 项目结构解析
+## 前端项目
+<a href="https://github.com/StarTraceDev/equipment-analysis-backend-web" target="blank">Equipment Analysis Backend Web</a>
+
+## 项目结构解析
 
 ```
 src/
@@ -47,7 +47,7 @@ src/
         └── equipment-analysis.module.ts   # 功能模块注册
 ```
 
-## 🔧 功能说明与接口列表
+## 功能说明与接口列表
 
 ### 支持的 API 路径（Base URL: `http://localhost:3000/equipment/analysis`）
 
